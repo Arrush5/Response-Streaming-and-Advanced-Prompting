@@ -1,4 +1,4 @@
-# Day 8: Response Streaming & Advanced Prompting
+# Response Streaming & Advanced Prompting
 
 This repository focuses on integrating Large Language Models (LLMs) with Python. The project demonstrates a real-time streaming API built with FastAPI and scripts exploring prompt engineering techniques.
 
