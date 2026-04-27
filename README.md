@@ -7,7 +7,7 @@ This repository focuses on integrating Large Language Models (LLMs) with Python.
 * `advanced_prompts.py`: Python script demonstrating different prompting techniques.
 * `requirements.txt`: Required Python packages (`fastapi`, `uvicorn`, `google-genai`, `pydantic`).
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 1. **Clone the repository:**
    ```bash
